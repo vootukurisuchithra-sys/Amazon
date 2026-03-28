@@ -11,6 +11,7 @@ namespace Amazon
         static void Main(string[] args)
         {
             Console.WriteLine("hello world");
+            console.writeline("hjgjnh");
         }
     }
 }
